@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Operating System Simulation Tools</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#/" aria-label="Operating System Simulation Tools Home">
+        <span class="brand-title">Operating System Simulation Tools</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a class="nav-link" data-nav="home" href="#/">Home</a>
+        <a class="nav-link" data-nav="concepts" href="#/concepts">Simulation Concepts</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="site-main" tabindex="-1">
+    <div class="container" id="app-root">
+      <noscript>
+        <div class="panel error-banner" role="alert">
+          JavaScript is required to run the interactive OS algorithm simulations.
+        </div>
+      </noscript>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Operating System Simulation Tools</span>
+      <span class="footer-credit">Developed by SHYAM PATEL</span>
+    </div>
+  </footer>
+
+  <!-- Pure Algorithm Engines -->
+  <script defer src="js/algorithms/cpu.js"></script>
+  <script defer src="js/algorithms/page.js"></script>
+  <script defer src="js/algorithms/memory.js"></script>
+  <script defer src="js/algorithms/banker.js"></script>
+
+  <!-- Catalog & UI Views -->
+  <script defer src="js/catalog.js"></script>
+  <script defer src="js/ui/stepper.js"></script>
+  <script defer src="js/ui/cpuView.js"></script>
+  <script defer src="js/ui/pageView.js"></script>
+  <script defer src="js/ui/memoryView.js"></script>
+  <script defer src="js/ui/bankerView.js"></script>
+
+  <!-- Router & App Shell -->
+  <script defer src="js/app.js"></script>
+</body>
+</html>
